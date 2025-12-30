@@ -1,0 +1,15 @@
+pump wiring 
+
+pin 17 gpio (pin 11 and gpio17) should be connected to in 
+ground is pin9 (right next it)
+
+servo wiring 
+
+SDA (GPIO 2)	Pin 3
+SCL (GPIO 3)	Pin 5
+VCC pin 2 
+V++ external power for servo - give positive terminal 
+GND - gnd to ground on bread board 
+this ground line connects to grn on pi to connect the circuit
+
+
